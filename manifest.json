@@ -1,0 +1,19 @@
+{
+  "name": "Calendario de Adviento · Arte y Animales",
+  "short_name": "Adviento Creativo",
+  "description": "24 retos creativos de dibujo, pintura, manualidades y animales para una niña de 9 años",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#961626",
+  "theme_color": "#9B1B2B",
+  "icons": [
+    {
+      "src": "./icon-192.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
